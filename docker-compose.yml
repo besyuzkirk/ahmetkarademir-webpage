@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  webpage:
+    build: .
+    container_name: ahmetkarademir-webpage
+    ports:
+      - "8080:80"
+    restart: unless-stopped
